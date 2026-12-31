@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#11191d">
+  <title>雾海推冰 · 货轮甲板</title>
+  <link rel="icon" href="../minigame/art/floe.png">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box; -webkit-user-select:none; user-select:none;}
+    html,body,canvas {display:block;width:100%;height:100%;overflow:hidden;touch-action:none;overscroll-behavior:none}
+    body{background:#11191d;position:fixed;inset:0;}
+    canvas{cursor:grab;-webkit-tap-highlight-color:transparent}
+    canvas:active{cursor:grabbing}
+    #safe{position:fixed;visibility:hidden;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+  </style>
+</head>
+<body>
+  <div id="safe"></div>
+  <canvas aria-label="雾海推冰。在甲板上向前滑动，松手发射。按 R 重来，H 提示，M 选关。"></canvas>
+  <script src="./play.js?v=9"></script>
+</body>
+</html>
